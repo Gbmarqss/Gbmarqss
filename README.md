@@ -43,7 +43,7 @@ Focado no desenvolvimento de aplicações de alta performance e na criação de 
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">📸 ChurchFlow (Desktop App)</h3>
+      <h3 align="center">📸 Crivo (Desktop App)</h3>
       <div align="center">
        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
       </div>
