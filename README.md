@@ -16,7 +16,6 @@ Focado no desenvolvimento de aplicações de alta performance e na criação de 
 <div align="left">
 
   **Linguagens:** <br/>
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Bash_Script-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
@@ -32,7 +31,6 @@ Focado no desenvolvimento de aplicações de alta performance e na criação de 
   <br />
   
   **Frontend & Frameworks:** <br/>
-  <img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=black" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
 
@@ -47,7 +45,7 @@ Focado no desenvolvimento de aplicações de alta performance e na criação de 
     <td width="50%">
       <h3 align="center">📸 ChurchFlow (Desktop App)</h3>
       <div align="center">
-        <img src="https://img.shields.io/badge/Rust_|_Tauri-orange?style=for-the-badge" />
+       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
       </div>
       <p align="center">
         Software de curadoria fotográfica focado em <strong>performance extrema</strong> e gerenciamento eficiente de I/O.
