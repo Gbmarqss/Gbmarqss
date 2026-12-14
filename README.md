@@ -1,77 +1,52 @@
-# Olá, eu sou o Gabriel Marques! 👋
+# Olá, eu sou o Gabriel Marques 👋
 
-### 💻 Desenvolvedor Backend & Infraestrutura
+### Automação de processos com Python e IA
 
-Focado no desenvolvimento de aplicações de alta performance e na criação de infraestruturas resilientes. Atuo na **convergência entre código e hardware**, otimizando recursos desde o gerenciamento de memória em aplicações até a administração de sistemas operacionais.
+Transformo rotinas manuais e repetitivas em fluxos automatizados. No trabalho, atuo com suporte e qualidade em uma empresa de software para a indústria farmacêutica, usando Python e IA generativa para gerar relatórios, atas e documentação técnica a partir de e-mail, agenda e CRM. Fora dele, construo ferramentas para resolver problemas reais da minha igreja.
 
-🔭 **Foco Técnico Atual:**
-- **Desenvolvimento de Software:** Criação de aplicações Desktop de alto desempenho processando arquivos complexos (RAW) sem bloqueio de UI usando **Rust + Tauri**.
-- **Infraestrutura e DevOps:** Containerização de serviços, automação de deploys com **Docker** e **Shell Script**, e integração contínua (CI/CD).
-- **Sistemas Operacionais:** Administração avançada e otimização de ambientes **Linux (Debian/Pop!_OS)**.
+📍 Rio de Janeiro · 🎓 Análise e Desenvolvimento de Sistemas (Estácio, 2027) · ☁️ Oracle Cloud Infrastructure Certified
 
 ---
 
-### 🛠️ Tech Stack & Ferramentas
+### 🛠️ Ferramentas
+
+**IA:** Claude, Claude Code, Gemini, Whisper, engenharia de prompt, agentes de IA  
+**Linguagens e dados:** Python, pandas, OpenCV, ffmpeg, SQL, JavaScript, TypeScript  
+**Web:** React, Supabase, Tailwind, Vercel  
+**Infra:** Linux, Git, Oracle Cloud
 
 <div align="left">
-
-  **Linguagens:** <br/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Bash_Script-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-  
-  <br />
-
-  **Infraestrutura & Banco de Dados:** <br/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  
-  <br />
-  
-  **Frontend & Frameworks:** <br/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </div>
 
 ---
 
-### 🚀 Projetos em Destaque
+### 🚀 Projetos
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">📸 Crivo (Desktop App)</h3>
-      <div align="center">
-       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-      </div>
-      <p align="center">
-        Software de curadoria fotográfica focado em <strong>performance extrema</strong> e gerenciamento eficiente de I/O.
-        <br/><br/>
-        <strong>Arquitetura:</strong> Leitura assíncrona de FileSystem para processamento pesado de arquivos RAW, garantindo interface fluida mesmo em hardware modesto.
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">☁️ Escalados (SaaS)</h3>
-      <div align="center">
-          <img src="https://img.shields.io/badge/React_|_Tailwind-blue?style=for-the-badge" />
-        </a>
-      </div>
-      <p align="center">
-        Plataforma web para gestão inteligente de escalas e otimização de equipes.
-        <br/><br/>
-        <strong>Arquitetura:</strong> Implementação de algoritmos lógicos customizados para distribuição de carga de trabalho e "Prevenção de Burnout", com interface reativa.
-      </p>
-    </td>
-  </tr>
-</table>
+**🎬 [Cortes do Culto](https://github.com/Gbmarqss/cortes-culto)**  
+Transforma a gravação do culto em vídeo da pregação para o YouTube, legenda revisada e cortes verticais que seguem o pregador. Transcrição local com Whisper, enquadramento automático com OpenCV, edição com ffmpeg e revisão feita por um agente de IA (Claude Code).  
+`Python` `Whisper` `OpenCV` `ffmpeg` `Claude Code`
+
+**📅 Escalados** *(código privado)*  
+Plataforma de escalas de voluntários para várias igrejas, com versão web e aplicativo Android, testes automatizados e deploy contínuo.  
+`React` `Supabase` `Capacitor` `Vitest`
+
+**📸 Crivo** *(código privado)*  
+Aplicativo desktop de curadoria de fotos: análise automática de qualidade, agrupamento por evento e exportação para redes sociais.  
+`Python` `OpenCV` `React` `TypeScript`
 
 ---
 
-<div align="center">
+<div align="left">
   <a href="https://www.linkedin.com/in/gabriel-marques-658620209" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:gabrielscm2005@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </div>
